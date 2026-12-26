@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b4e">
+<meta name="description" content="Shree Swami Samarth Travels — local taxi, outstation trips, airport transfers, wedding and family travel in Kalyan, Ulhasnagar and Mumbai.">
+<title>Shree Swami Samarth Travels | Safe & Reliable Travel</title>
+<style>
+:root{--navy:#102b4e;--blue:#1769aa;--gold:#f3b642;--ink:#172337;--muted:#66758a;--bg:#f5f8fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #0002}
+.nav{max-width:1120px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;line-height:1.2}.logo{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--navy);font-size:23px}
+.brand small{display:block;font-size:11px;color:#d7e5f4;font-weight:500;margin-top:4px}
+nav{display:flex;align-items:center;gap:18px}nav a{color:white;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+select,button,input,textarea{font:inherit}.lang{background:#fff;color:var(--navy);border:0;border-radius:8px;padding:8px}
+.hero{background:linear-gradient(115deg,#102b4eeb,#1769aadd),url('https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}
+.hero-inner{max-width:1120px;margin:auto;padding:90px 20px 100px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;max-width:720px;margin:14px 0}.hero p{font-size:18px;color:#e5eef8;max-width:620px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{display:inline-block;border:0;border-radius:9px;padding:13px 20px;text-decoration:none;font-weight:700;cursor:pointer}.primary{background:var(--gold);color:#172337}.secondary{border:1px solid #ffffffa8;color:#fff;background:#ffffff12}
+.wrap{max-width:1120px;margin:auto;padding:65px 20px}.section-head{text-align:center;max-width:680px;margin:0 auto 35px}.section-head h2{font-size:clamp(27px,4vw,38px);color:var(--navy);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{background:white;padding:24px;border-radius:15px;box-shadow:0 5px 24px #102b4e0b;border:1px solid #e8eef5}.card .ico{font-size:29px}.card h3{color:var(--navy);margin:12px 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-panel{background:#eaf2fa;border-radius:18px;padding:30px}.about-panel h2{color:var(--navy);font-size:32px;line-height:1.2}.checks{padding:0;list-style:none}.checks li{margin:11px 0}.checks li:before{content:"✓";color:#16845a;font-weight:bold;margin-right:10px}
+.areas{background:var(--navy);color:#fff;text-align:center}.areas h2{color:#fff}.chips{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:25px}.chip{border:1px solid #ffffff55;border-radius:30px;padding:10px 18px}
+.booking{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}.booking-info{background:var(--navy);color:white;padding:30px;border-radius:16px}.booking-info h2{font-size:30px;line-height:1.2}.booking-info p{color:#dce7f3}.form{background:white;padding:28px;border-radius:16px;box-shadow:0 5px 24px #102b4e0b}.field{margin-bottom:14px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}.field input,.field textarea,.field select{width:100%;border:1px solid #d8e1eb;border-radius:8px;padding:11px;background:#fff;color:var(--ink)}.field textarea{min-height:85px;resize:vertical}.submit{width:100%;background:#16845a;color:#fff}.note{font-size:12px;color:var(--muted);margin-top:12px}
+footer{background:#091c33;color:#dce7f3;padding:27px 20px;text-align:center;font-size:13px}footer strong{color:#fff}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}nav{gap:10px}nav a{display:none}}
+@media(max-width:600px){.hero-inner{padding:70px 20px}.wrap{padding:48px 18px}.cards,.about-grid,.booking{grid-template-columns:1fr}.brand{font-size:14px}.lang{max-width:100px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+ <div class="brand"><div class="logo">ॐ</div><div>SHREE SWAMI SAMARTH TRAVELS<small data-i18n="tag">Your journey, our responsibility</small></div></div>
+ <nav><a href="#home" data-i18n="navHome">Home</a><a href="#services" data-i18n="navServices">Services</a><a href="#about" data-i18n="navAbout">About</a><a href="#contact" data-i18n="navContact">Contact</a></nav>
+ <select class="lang" id="language" aria-label="Choose language"><option value="en">English</option><option value="mr">मराठी</option><option value="hi">हिन्दी</option></select>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+ <div class="eyebrow" data-i18n="eyebrow">Kalyan • Ulhasnagar • Mumbai</div>
+ <h1 data-i18n="heroTitle">Travel comfortably. Arrive confidently.</h1>
+ <p data-i18n="heroText">Reliable travel services for your everyday rides, airport transfers, outstation journeys and special family occasions.</p>
+ <div class="actions"><a class="btn primary" href="#contact" data-i18n="bookBtn">Enquire / Book a Ride</a><a class="btn secondary" href="#services" data-i18n="servicesBtn">Explore Services</a></div>
+</div></section>
+<section class="wrap" id="services"><div class="section-head"><h2 data-i18n="servicesTitle">Our Travel Services</h2><p data-i18n="servicesIntro">A ride for every plan — short, long or special.</p></div>
+ <div class="cards">
+  <article class="card"><div class="ico">🚕</div><h3 data-i18n="localTitle">Local Taxi</h3><p data-i18n="localText">Convenient rides around Kalyan, Ulhasnagar, Mumbai and nearby areas.</p></article>
+  <article class="card"><div class="ico">🛣️</div><h3 data-i18n="outTitle">Outstation Trips</h3><p data-i18n="outText">Plan a comfortable journey beyond the city for work or leisure.</p></article>
+  <article class="card"><div class="ico">✈️</div><h3 data-i18n="airportTitle">Airport Pickup & Drop</h3><p data-i18n="airportText">Pre-arranged transfers to and from the airport.</p></article>
+  <article class="card"><div class="ico">🎉</div><h3 data-i18n="eventTitle">Wedding & Family Trips</h3><p data-i18n="eventText">Travel support for family functions, celebrations and special days.</p></article>
+ </div>
+</section>
+<section class="about" id="about"><div class="wrap about-grid">
+ <div><div class="eyebrow" data-i18n="aboutEyebrow">About our service</div><h2 data-i18n="aboutTitle">Shree Swami Samarth Travels</h2><p data-i18n="aboutText">We aim to make every journey convenient and dependable. Tell us your pickup point, destination and travel date — we'll get back to you to discuss availability and the fare.</p>
+ <ul class="checks"><li data-i18n="point1">Service across Kalyan, Ulhasnagar and Mumbai</li><li data-i18n="point2">Local and outstation travel enquiries</li><li data-i18n="point3">Advance booking enquiries welcome</li></ul></div>
+ <div class="about-panel"><div style="font-size:42px">🚘</div><h2 data-i18n="vehicleTitle">Your trip starts here</h2><p data-i18n="vehicleText">Share your travel requirements with us. Vehicle details, availability and pricing can be confirmed directly before your trip.</p><a class="btn primary" href="#contact" data-i18n="contactBtn">Contact Us</a></div>
+</div></section>
+<section class="areas"><div class="wrap"><div class="section-head"><h2 data-i18n="areasTitle">Areas We Serve</h2><p style="color:#dce7f3" data-i18n="areasText">Based around the Mumbai Metropolitan Region.</p></div><div class="chips"><span class="chip">Kalyan</span><span class="chip">Ulhasnagar</span><span class="chip">Mumbai</span></div></div></section>
+<section class="wrap" id="contact"><div class="booking">
+ <div class="booking-info"><div class="eyebrow" data-i18n="contactEyebrow">Let's plan your ride</div><h2 data-i18n="contactTitle">Request a booking</h2><p data-i18n="contactText">Fill in the trip details. Your enquiry will open in WhatsApp so you can send it to us.</p><p><strong data-i18n="serviceAreaLabel">Service area:</strong><br>Kalyan • Ulhasnagar • Mumbai</p><p data-i18n="availabilityNote">Booking is subject to confirmation of availability and fare.</p></div>
+ <form class="form" id="bookingForm">
+  <div class="field"><label for="name" data-i18n="nameLabel">Your name</label><input id="name" required autocomplete="name" placeholder="Enter your name"></div>
+  <div class="field"><label for="phone" data-i18n="phoneLabel">Your phone number</label><input id="phone" required type="tel" autocomplete="tel" placeholder="Enter your number"></div>
+  <div class="field"><label for="service" data-i18n="typeLabel">Travel service</label><select id="service"><option value="Local taxi">Local taxi</option><option value="Outstation trips">Outstation trips</option><option value="Airport pickup/drop">Airport pickup/drop</option><option value="Wedding and family trips">Wedding and family trips</option></select></div>
+  <div class="field"><label for="date" data-i18n="dateLabel">Travel date</label><input id="date" type="date"></div>
+  <div class="field"><label for="trip" data-i18n="tripLabel">Pickup and destination</label><textarea id="trip" required placeholder="Pickup location → Destination"></textarea></div>
+  <button class="btn submit" type="submit" data-i18n="sendBtn">Send enquiry on WhatsApp</button>
+  <p class="note" data-i18n="formNote">This form prepares a WhatsApp message. It does not take payment or confirm a booking automatically.</p>
+ </form>
+</div></section>
+</main>
+<footer><strong>Shree Swami Samarth Travels</strong><br><span data-i18n="footerLine">Kalyan • Ulhasnagar • Mumbai | Travel with confidence</span><br>© <span id="year"></span> Shree Swami Samarth Travels</footer>
+<script>
+const copy={
+en:{tag:"Your journey, our responsibility",navHome:"Home",navServices:"Services",navAbout:"About",navContact:"Contact",eyebrow:"Kalyan • Ulhasnagar • Mumbai",heroTitle:"Travel comfortably. Arrive confidently.",heroText:"Reliable travel services for your everyday rides, airport transfers, outstation journeys and special family occasions.",bookBtn:"Enquire / Book a Ride",servicesBtn:"Explore Services",servicesTitle:"Our Travel Services",servicesIntro:"A ride for every plan — short, long or special.",localTitle:"Local Taxi",localText:"Convenient rides around Kalyan, Ulhasnagar, Mumbai and nearby areas.",outTitle:"Outstation Trips",outText:"Plan a comfortable journey beyond the city for work or leisure.",airportTitle:"Airport Pickup & Drop",airportText:"Pre-arranged transfers to and from the airport.",eventTitle:"Wedding & Family Trips",eventText:"Travel support for family functions, celebrations and special days.",aboutEyebrow:"About our service",aboutTitle:"Shree Swami Samarth Travels",aboutText:"We aim to make every journey convenient and dependable. Tell us your pickup point, destination and travel date — we'll get back to you to discuss availability and the fare.",point1:"Service across Kalyan, Ulhasnagar and Mumbai",point2:"Local and outstation travel enquiries",point3:"Advance booking enquiries welcome",vehicleTitle:"Your trip starts here",vehicleText:"Share your travel requirements with us. Vehicle details, availability and pricing can be confirmed directly before your trip.",contactBtn:"Contact Us",areasTitle:"Areas We Serve",areasText:"Based around the Mumbai Metropolitan Region.",contactEyebrow:"Let's plan your ride",contactTitle:"Request a booking",contactText:"Fill in the trip details. Your enquiry will open in WhatsApp so you can send it to us.",serviceAreaLabel:"Service area:",availabilityNote:"Booking is subject to confirmation of availability and fare.",nameLabel:"Your name",phoneLabel:"Your phone number",typeLabel:"Travel service",dateLabel:"Travel date",tripLabel:"Pickup and destination",sendBtn:"Send enquiry on WhatsApp",formNote:"This form prepares a WhatsApp message. It does not take payment or confirm a booking automatically.",footerLine:"Kalyan • Ulhasnagar • Mumbai | Travel with confidence"},
+mr:{tag:"तुमचा प्रवास, आमची जबाबदारी",navHome:"मुख्यपृष्ठ",navServices:"सेवा",navAbout:"आमच्याबद्दल",navContact:"संपर्क",eyebrow:"कल्याण • उल्हासनगर • मुंबई",heroTitle:"आरामदायी प्रवास करा. निर्धास्त पोहोचा.",heroText:"दैनंदिन प्रवास, विमानतळ पिकअप-ड्रॉप, बाहेरगावी प्रवास आणि कौटुंबिक कार्यक्रमांसाठी विश्वासार्ह सेवा.",bookBtn:"चौकशी / गाडी बुक करा",servicesBtn:"सेवा पहा",servicesTitle:"आमच्या प्रवास सेवा",servicesIntro:"प्रत्येक प्रवासासाठी योग्य सेवा.",localTitle:"लोकल टॅक्सी",localText:"कल्याण, उल्हासनगर, मुंबई आणि आसपासच्या भागात प्रवास.",outTitle:"आऊटस्टेशन प्रवास",outText:"कामासाठी किंवा फिरण्यासाठी शहराबाहेरील आरामदायी प्रवास.",airportTitle:"विमानतळ पिकअप आणि ड्रॉप",airportText:"विमानतळावर ये-जा करण्यासाठी आगाऊ नियोजित सेवा.",eventTitle:"लग्न आणि कौटुंबिक प्रवास",eventText:"कौटुंबिक समारंभ आणि विशेष कार्यक्रमांसाठी प्रवास सेवा.",aboutEyebrow:"आमच्या सेवांबद्दल",aboutTitle:"श्री स्वामी समर्थ ट्रॅव्हल्स",aboutText:"प्रत्येक प्रवास सोयीस्कर आणि विश्वासार्ह करण्याचा आमचा प्रयत्न आहे. पिकअप ठिकाण, गंतव्यस्थान आणि प्रवासाची तारीख कळवा — उपलब्धता आणि भाड्याबद्दल आम्ही संपर्क करू.",point1:"कल्याण, उल्हासनगर आणि मुंबई येथे सेवा",point2:"लोकल आणि आऊटस्टेशन प्रवासाची चौकशी",point3:"आगाऊ बुकिंगसाठी चौकशी करू शकता",vehicleTitle:"तुमचा प्रवास इथून सुरू होतो",vehicleText:"तुमच्या प्रवासाची माहिती आम्हाला पाठवा. गाडीची माहिती, उपलब्धता आणि भाडे प्रवासापूर्वी निश्चित करता येईल.",contactBtn:"संपर्क करा",areasTitle:"आमची सेवा क्षेत्रे",areasText:"मुंबई महानगर प्रदेशावर आधारित सेवा.",contactEyebrow:"तुमचा प्रवास ठरवूया",contactTitle:"बुकिंगसाठी चौकशी",contactText:"प्रवासाची माहिती भरा. चौकशीचा संदेश WhatsApp मध्ये उघडेल; तिथून आम्हाला पाठवा.",serviceAreaLabel:"सेवा क्षेत्र:",availabilityNote:"बुकिंग गाडीची उपलब्धता आणि भाडे निश्चित झाल्यानंतरच मान्य होईल.",nameLabel:"तुमचे नाव",phoneLabel:"तुमचा मोबाईल नंबर",typeLabel:"प्रवास सेवा",dateLabel:"प्रवासाची तारीख",tripLabel:"पिकअप ठिकाण आणि गंतव्यस्थान",sendBtn:"WhatsApp वर चौकशी पाठवा",formNote:"हा फॉर्म WhatsApp संदेश तयार करतो. यातून पेमेंट किंवा बुकिंगची आपोआप पुष्टी होत नाही.",footerLine:"कल्याण • उल्हासनगर • मुंबई | विश्वासाने प्रवास करा"},
+hi:{tag:"आपका सफर, हमारी जिम्मेदारी",navHome:"होम",navServices:"सेवाएँ",navAbout:"हमारे बारे में",navContact:"संपर्क",eyebrow:"कल्याण • उल्हासनगर • मुंबई",heroTitle:"आराम से सफर करें। भरोसे से पहुँचें।",heroText:"रोज़ाना की यात्रा, एयरपोर्ट ट्रांसफर, आउटस्टेशन यात्रा और पारिवारिक कार्यक्रमों के लिए भरोसेमंद सेवा।",bookBtn:"पूछताछ / गाड़ी बुक करें",servicesBtn:"सेवाएँ देखें",servicesTitle:"हमारी यात्रा सेवाएँ",servicesIntro:"हर योजना के लिए यात्रा सेवा।",localTitle:"लोकल टैक्सी",localText:"कल्याण, उल्हासनगर, मुंबई और आसपास के क्षेत्रों में यात्रा।",outTitle:"आउटस्टेशन ट्रिप",outText:"काम या घूमने के लिए शहर से बाहर आरामदायक यात्रा।",airportTitle:"एयरपोर्ट पिकअप और ड्रॉप",airportText:"एयरपोर्ट आने-जाने के लिए पहले से तय ट्रांसफर।",eventTitle:"शादी और पारिवारिक यात्रा",eventText:"पारिवारिक समारोह और खास मौकों के लिए यात्रा सेवा।",aboutEyebrow:"हमारी सेवा के बारे में",aboutTitle:"श्री स्वामी समर्थ ट्रैवल्स",aboutText:"हम हर यात्रा को सुविधाजनक और भरोसेमंद बनाने का प्रयास करते हैं। पिकअप स्थान, गंतव्य और यात्रा की तारीख बताएँ — उपलब्धता और किराये पर बात करने के लिए हम संपर्क करेंगे।",point1:"कल्याण, उल्हासनगर और मुंबई में सेवा",point2:"लोकल और आउटस्टेशन यात्रा की पूछताछ",point3:"एडवांस बुकिंग के लिए पूछताछ कर सकते हैं",vehicleTitle:"आपकी यात्रा यहाँ से शुरू होती है",vehicleText:"अपनी यात्रा की जानकारी भेजें। गाड़ी की जानकारी, उपलब्धता और किराया यात्रा से पहले तय किया जा सकता है।",contactBtn:"संपर्क करें",areasTitle:"हमारे सेवा क्षेत्र",areasText:"मुंबई महानगर क्षेत्र के आसपास सेवा।",contactEyebrow:"आइए आपकी यात्रा तय करें",contactTitle:"बुकिंग के लिए पूछताछ",contactText:"यात्रा की जानकारी भरें। आपका संदेश WhatsApp में खुलेगा, जहाँ से आप हमें भेज सकते हैं।",serviceAreaLabel:"सेवा क्षेत्र:",availabilityNote:"बुकिंग उपलब्धता और किराया तय होने के बाद ही पक्की होगी।",nameLabel:"आपका नाम",phoneLabel:"आपका मोबाइल नंबर",typeLabel:"यात्रा सेवा",dateLabel:"यात्रा की तारीख",tripLabel:"पिकअप स्थान और गंतव्य",sendBtn:"WhatsApp पर पूछताछ भेजें",formNote:"यह फॉर्म WhatsApp संदेश तैयार करता है। इससे भुगतान या बुकिंग की अपने-आप पुष्टि नहीं होती।",footerLine:"कल्याण • उल्हासनगर • मुंबई | भरोसे के साथ सफर करें"}
+};
+document.getElementById('language').addEventListener('change',e=>{const lang=copy[e.target.value];document.documentElement.lang=e.target.value;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(lang[k])el.textContent=lang[k]})});
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ // Replace 91XXXXXXXXXX below with the business WhatsApp number, including country code.
+ const businessWhatsApp='919807642777';
+ if(businessWhatsApp.includes('X')){alert('Website setup needed: replace 91XXXXXXXXXX in the code with your business WhatsApp number.');return;}
+ const lang=document.getElementById('language').value;
+ const labels={en:['Name','Phone','Service','Date','Trip'],mr:['नाव','फोन','सेवा','तारीख','प्रवास'],hi:['नाम','फोन','सेवा','तारीख','यात्रा']}[lang];
+ const vals=[document.getElementById('name').value,document.getElementById('phone').value,document.getElementById('service').value,document.getElementById('date').value||'Not specified',document.getElementById('trip').value];
+ const message='Shree Swami Samarth Travels - Booking Enquiry\n'+labels.map((l,i)=>l+': '+vals[i]).join('\n');
+ window.open('https://wa.me/'+businessWhatsApp+'?text='+encodeURIComponent(message),'_blank','noopener');
+});
+</script>
+</body></html>
